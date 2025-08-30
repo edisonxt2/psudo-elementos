@@ -1,0 +1,51 @@
+html {
+    font-family: sans-serif;
+}
+
+.botones{
+    display: flex;
+    justify-content: center;
+    gap: 2%;
+}
+
+.boton {
+    background-color: #48e;
+    border-radius: 1rem;
+    padding: 0.8%;
+    text-align: center;
+    font-weight: bold;
+    text-decoration: none;
+    color: #fff;
+}
+
+.boton:hover {
+    background-color: #e48;
+}
+
+.boton:active{
+    transform: scale(0.8,0.9);
+}
+
+#parrafo1:target{
+    background-color: #6664;
+}
+#parrafo2:target{
+    background-color: #6664;
+}
+#parrafo3:target{
+    background-color: #6664;
+}
+
+
+#parrafo1::selection {
+    background-color: #000;
+    color: #fff;
+}
+
+.lista {
+    list-style-type: none;
+}
+
+.lista li::before {
+    content: "🎣";
+}

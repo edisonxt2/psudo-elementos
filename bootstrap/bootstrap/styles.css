@@ -1,0 +1,25 @@
+body {
+    padding: 2rem;
+}
+
+header {
+    background-color: #4446;
+}
+
+.d-block{
+    height: 40vh;
+}
+
+.videoy {
+    width: 70%;
+    margin: auto;
+    aspect-ratio: 16/9;
+}
+
+.container-2{
+    margin-top: 2%;
+}
+
+.btn {
+    margin-top: 1rem;
+}

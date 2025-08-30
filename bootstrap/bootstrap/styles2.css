@@ -1,0 +1,130 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+@font-face {
+    font-family: 'Concert_One';
+    src: url(./fonts/Concert_One/ConcertOne-Regular.ttf);
+    font-weight: normal;
+    font-style: normal;
+}
+
+html {
+    font-family: 'Concert_One';
+    color: #fff;
+}
+
+body {
+    background-color: pink;
+
+}
+
+header {
+    width: 100%;
+    display: flex;
+    min-height: 12vh;
+    background-color: gray;
+    justify-content: center;
+    margin-bottom: 1rem;
+    align-items: center;
+}
+
+nav {
+    flex-basis: 100%;
+    min-height: 8vh;
+    display: flex;
+    justify-content: center;
+    background-color: grey;
+    margin-bottom: 1rem;
+    align-items: center;
+}
+
+.contenedor {
+    display: flex;
+    /* height: 58.5vh; */
+    gap: 2%;
+}
+
+.a_left{
+    flex-basis: 40%;
+    display: flex;
+    /* flex-flow: row nowrap;
+    gap: 1rem; */
+    /* height: 59vh; */
+}
+
+.caja1 {
+    flex-basis: 100%;
+    background-color: rgba(0, 0, 0, 0.685);
+    /* height: 59vh; */
+
+}
+
+.a_rigth {
+    /* display: flex; */
+    gap: 2%;
+    /* flex-flow: column nowrap; */
+    flex-basis: 60%;
+    display: flex;
+    flex-direction: column;
+}
+
+.caja2, .caja3{
+    background-color: grey;
+    color: #fff;
+    /* height: 18vh; */
+    flex-basis: 100%    ;
+}
+
+footer {
+    margin-top: 1rem;
+    min-height: 10vh;
+    display: flex;
+    flex-flow: row nowrap;
+    gap: 1rem;
+    text-align: center;
+}
+
+footer a img {
+    width: 50px;
+}
+
+.nombre{
+    flex-basis: 60vw;
+    background-color: grey;
+}
+
+.redes {
+    flex-basis: 40vw;
+    background-color: grey;
+}
+
+.caja1 img{
+    width: 100%;
+}
+
+.caja3 iframe{
+    width: 80%;
+
+}
+
+@media screen and (max-width: 800px){
+    .contenedor {
+        flex-direction: column;    
+        gap: 2%;
+    }
+    .contenedor .a_left {
+        width: 100%;
+
+    }
+
+    .caja3 iframe {
+        width: 100%;
+    }
+
+    .caja2, .caja3 {
+        padding: 0.5rem;
+    }
+}

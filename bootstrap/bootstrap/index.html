@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>bootstrap</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+</head>
+<body>
+<header>
+    <!--carrusel-->
+    <div id="carouselExampleIndicators" class="carousel slide">
+    <div class="carousel-indicators">
+        <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+        <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="1" aria-label="Slide 2"></button>
+        <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="2" aria-label="Slide 3"></button>
+        <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="3" aria-label="Slide 4"></button>
+        <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="4" aria-label="Slide 5"></button>
+    </div>
+    <div class="carousel-inner">
+        <div class="carousel-item active">
+            <img src="images/banner1.jpg" class="d-block w-100" alt="Banner1">
+        </div>
+        <div class="carousel-item">
+            <img src="images/banner2.jpg" class="d-block w-100" alt="banner2">
+        </div>
+        <div class="carousel-item">
+            <img src="images/banner3.jpg" class="d-block w-100" alt="banne3">
+        </div>
+        <div class="carousel-item">
+            <img src="images/banner4.png" class="d-block w-100" alt="banner4">
+        </div>
+        <div class="carousel-item">
+            <img src="images/banner5.jpg" class="d-block w-100" alt="banner5">
+        </div>
+    </div>
+    <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Previous</span>
+    </button>
+    <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="next">
+        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Next</span>
+    </button>
+    </div>
+</header>
+
+<!--Barra navegación-->
+<nav>
+    <ul class="nav nav-tabs" id="myTab" role="tablist">
+        <li class="nav-item" role="presentation">
+            <button class="nav-link active" id="home-tab"><a href="index2.html">HOME</a></button>
+        </li>
+        <li class="nav-item" role="presentation">
+            <button class="nav-link" id="profile-tab" data-bs-toggle="tab" data-bs-target="#profile-tab-pane" type="button" role="tab" aria-controls="profile-tab-pane" aria-selected="false">Profile</button>
+        </li>
+        <li class="nav-item" role="presentation">
+            <button class="nav-link" id="contact-tab" data-bs-toggle="tab" data-bs-target="#contact-tab-pane" type="button" role="tab" aria-controls="contact-tab-pane" aria-selected="false">Contact</button>
+        </li>
+        <li class="nav-item" role="presentation">
+            <button class="nav-link" id="disabled-tab" data-bs-toggle="tab" data-bs-target="#disabled-tab-pane" type="button" role="tab" aria-controls="disabled-tab-pane" aria-selected="false">Disabled</button>
+        </li>
+    </ul>
+    <div class="tab-content" id="myTabContent">
+        <div class="tab-pane fade show active" id="home-tab-pane" role="tabpanel" aria-labelledby="home-tab" tabindex="0">...</div>
+        <div class="tab-pane fade" id="profile-tab-pane" role="tabpanel" aria-labelledby="profile-tab" tabindex="0">...</div>
+        <div class="tab-pane fade" id="contact-tab-pane" role="tabpanel" aria-labelledby="contact-tab" tabindex="0">...</div>
+        <div class="tab-pane fade" id="disabled-tab-pane" role="tabpanel" aria-labelledby="disabled-tab" tabindex="0">...</div>
+    </div>
+</nav>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js" integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q" crossorigin="anonymous"></script>
+
+
+<script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js" integrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r" crossorigin="anonymous"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.min.js" integrity="sha384-7qAoOXltbVP82dhxHAUje59V5r2YsVfBafyUDxEdApLPmcdhBPg1DKg1ERo0BZlK" crossorigin="anonymous"></script>
+
+<main>
+    <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Ipsum quo unde nulla consectetur minus, nemo officia error ab vero assumenda, aperiam animi dolor soluta commodi iste maxime omnis esse et quos! Debitis iure maiores quibusdam vitae, earum alias libero nostrum ipsa quam eius temporibus laborum consequatur incidunt minima esse assumenda voluptatum voluptatibus a vel cum? Tempore ducimus quis provident ut illum accusamus dicta mollitia sit officiis rerum officia error veniam, corporis ipsa praesentium itaque numquam in explicabo quisquam et necessitatibus doloribus. Dignissimos at facere ut, expedita doloremque, in eveniet illo consequuntur amet quam odit. Modi, quas vitae asperiores velit debitis aut nemo ea nobis culpa quisquam explicabo dicta, amet at porro temporibus vel. Similique rerum laborum libero, quisquam iure deleniti.</p>
+<!--CONTENEDOR PRINCIPAL-->
+    <div class="container">
+        <!-- TRES COLUMNAS -->
+        <div class="container text-center">
+            <div class="row">
+                <div class="col-3 align-self-start">
+                Lorem ipsum dolor sit amet consectetur adipisicing elit. Praesentium, vero ab. Magni consequuntur corrupti recusandae beatae deserunt quae quos, quam at doloremque asperiores necessitatibus? Ullam excepturi rerum quos alias exercitationem.
+                </div>
+                <div class="col-6 align-self-center">
+                    <img src="images/animal.jpg" class="img-fluid" alt="imagen de ardilla">
+                </div>
+                <div class="col-3 align-self-end">
+                    Lorem ipsum dolor sit amet consectetur adipisicing elit. Eum doloribus ducimus odio, sint temporibus, eveniet officiis blanditiis natus aspernatur repudiandae cum! Commodi sit odio quisquam blanditiis, voluptates eos ab culpa?
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- DOS COLUMNAS -->
+    <div class="container container-2">
+        <div class="container text-center">
+            <div class="row align-items-start">
+                <div class="col">
+                    Lorem ipsum dolor, sit amet consectetur adipisicing elit. Ipsam illum commodi exercitationem architecto voluptates, cum excepturi fugit in autem officiis error officia voluptatem est quaerat laboriosam nam molestias quia ducimus. Nihil aperiam a totam corrupti.
+                </div>
+                <div class="col">
+                    <iframe class="videoy" src="https://www.youtube.com/embed/rO8bPlxREEA?si=mNkI_aNj4Bl3_fWt" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- ACORDEON -->
+    <div class="accordion" id="accordionPanelsStayOpenExample">
+        <div class="accordion-item">
+            <h2 class="accordion-header">
+                <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#panelsStayOpen-collapseOne" aria-expanded="true" aria-controls="panelsStayOpen-collapseOne">
+                    Gabriel Garcia Marquez
+                </button>
+            </h2>
+            <div id="panelsStayOpen-collapseOne" class="accordion-collapse collapse show">
+                <div class="accordion-body">
+                    <strong>This is the first item’s accordion body.</strong> It is shown by default, until the collapse plugin adds the appropriate classes that we use to style each element. These classes control the overall appearance, as well as the showing and hiding via CSS transitions. You can modify any of this with custom CSS or overriding our default variables. It’s also worth noting that just about any HTML can go within the <code>.accordion-body</code>, though the transition does limit overflow.
+                </div>
+            </div>
+        </div>
+        <div class="accordion-item">
+            <h2 class="accordion-header">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#panelsStayOpen-collapseTwo" aria-expanded="false" aria-controls="panelsStayOpen-collapseTwo">
+                Rafael Pombo
+            </button>
+            </h2>
+            <div id="panelsStayOpen-collapseTwo" class="accordion-collapse collapse">
+                <div class="accordion-body">
+                    <strong>This is the second item’s accordion body.</strong> It is hidden by default, until the collapse plugin adds the appropriate classes that we use to style each element. These classes control the overall appearance, as well as the showing and hiding via CSS transitions. You can modify any of this with custom CSS or overriding our default variables. It’s also worth noting that just about any HTML can go within the <code>.accordion-body</code>, though the transition does limit overflow.
+                </div>
+            </div>
+        </div>
+        <div class="accordion-item">
+            <h2 class="accordion-header">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#panelsStayOpen-collapseThree" aria-expanded="false" aria-controls="panelsStayOpen-collapseThree">
+                    Laura Restrepo
+                </button>
+            </h2>
+            <div id="panelsStayOpen-collapseThree" class="accordion-collapse collapse">
+                <div class="accordion-body">
+                    <strong>This is the third item’s accordion body.</strong> It is hidden by default, until the collapse plugin adds the appropriate classes that we use to style each element. These classes control the overall appearance, as well as the showing and hiding via CSS transitions. You can modify any of this with custom CSS or overriding our default variables. It’s also worth noting that just about any HTML can go within the <code>.accordion-body</code>, though the transition does limit overflow.
+                </div>
+            </div>
+        </div>
+        <!-- tres columnas y tres targetas -->
+        <div class="container text-center">
+            <div class="row align-items-start">
+                <div class="col">
+                    <div class="card" style="width: 18rem;">
+                        <img src="images/exito.png" class="card-img-top" alt="Logo Exito">
+                        <div class="card-body">
+                            <h5 class="card-title">EXITO</h5>
+                            <p class="card-text">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Blanditiis, nam!</p>
+                            <a href="" class="btn btn-primary">IR A EXITO</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="card" style="width: 18rem;">
+                        <img src="images/HC.png" class="card-img-top" alt="LOGO HC">
+                        <div class="card-body">
+                            <h5 class="card-title">HOMECENTER</h5>
+                            <p class="card-text">Lorem ipsum, dolor sit amet consectetur adipisicing elit. Totam, reprehenderit!</p>
+                            <a href="" class="btn btn-primary">IR A HOMECENTER</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="card" style="width: 18rem;">
+                        <img src="images/Carulla.png" class="card-img-top" alt="Logo Carulla">
+                        <div class="card-body">
+                            <h5 class="card-title">CARULLA</h5>
+                            <p class="card-text">Lorem ipsum dolor sit amet consectetur adipisicing elit. Eveniet, amet!</p>
+                            <a href="" class="btn btn-primary">IR A CARULLA</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- MODAL -->
+    <!-- Button trigger modal -->
+<button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#exampleModal">
+  Launch demo modal
+</button>
+
+<!-- Modal -->
+<div class="modal fade" id="exampleModal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h1 class="modal-title fs-5" id="exampleModalLabel">PASTORCITA</h1>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body">
+        <cite>
+        Pastorcita perdió sus ovejas
+        ¡Y quién sabe por dónde andarán!
+        -No te enfades, que oyeron tus quejas
+        y ellas mismas muy pronto vendrán.
+        Y no vendrán solas, que traerán sus colas,
+        Y ovejas y colas gran fiesta darán.
+
+        Pastorcita se queda dormida,
+        y soñando las oye balar;
+        se despierta y las llama enseguida,
+        y engañada se tiende a llorar.
+        No llores, Pastora, que niña que llora
+        bien pronto la oímos reír y cantar.
+
+        Levantóse contenta, esperando
+        que ha de verlas bien presto quizás;
+        y las vió; mas dio un grito observando
+        que dejaron las colas detrás.
+        ¡Ay mis ovejitas! ¡Pobres raboncitas!
+        ¿Dónde están mis colas? ¿no las veré más?
+
+        Pero andando con todo el rebaño
+        otro grito una tarde soltó,
+        cuando un gajo de un viejo castaño
+        cargadito de colas halló.
+        Secándose al viento, dos, tres, hasta ciento,
+        ¡allí unas tras otra colgadas las vio!
+
+        Dio un suspiro y un golpe en la frente,
+        Y ensayó cuanto pudo inventar,
+        miel, costura, variado ingrediente,
+        para tanto rabón remendar;
+        Buscó la colita de cada ovejita
+        Y al verlas como antes se puso a bailar.
+
+        
+
+        LA GALLINA Y EL CERDO
+
+        
+
+        Bebiendo una Gallina
+        de un arroyuelo,
+        a cada trago alzaba
+        la vista al Cielo,
+        y con el pico
+        gracias daba a quien hizo
+        licor tan rico.
+        -¿Qué es eso? -gruñó un Puerco-,
+        ¿Qué significa
+        tan ridícula mueca?
+        Y ella replica:
+        -Nada vecino.
+        La gratitud es griego
+        para un cochino.
+
+        Pero no hay alma noble
+        que no agradezca
+        hasta una gota de agua
+        que se le ofrezca;
+        y aun la Gallina
+        siente la inagotable
+        bondad divina.
+        </cite>
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+        <button type="button" class="btn btn-primary">Save changes</button>
+      </div>
+    </div>
+  </div>
+</div>
+    </div>
+</main>
+
+
+</body>
+</html>
